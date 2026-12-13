@@ -1,8 +1,8 @@
 cask "irightmouse-pro" do
-  version "2.5.1"
-  sha256 "f4b88ee88b7d43e0d3affbbc35b7a6feefab97f8647bb7fadfa970e086a77308"
+  version "2.5.2"
+  sha256 "f3520c485a2bc03f7c08af12ed2c1d0394b643ba35ecd1f49629dfbcba2c8008"
 
-  url "https://download.s21i.co99.net/26754613/0/5/ABUIABBtGAAgxK-_1wYog9u52QU.dmg?f=iRightMousePro_2.5.1_2026110701.dmg&v=1795135507"
+  url "https://download.s21i.co99.net/33780428/0/0/ABUIABBtGAAguan02AYokKP8nwI.dmg?f=iRightMousePro2.5.2_2026120401.dmg&v=1797067968"
   name "iRightMouse Pro"
   name "超级右键专业版"
   desc "Finder context menu tools"
