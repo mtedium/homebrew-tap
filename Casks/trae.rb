@@ -1,8 +1,8 @@
 cask "trae" do
-  version "3.6.24"
-  sha256 "12b1160a512d14c4239703aec6d4eb28056be524ff8004991d87d6c502508861"
+  version "3.6.38"
+  sha256 "5c300c75d3d6beb2d4275176f443b4f79e0501e201ad63693e14df493935124b"
 
-  url "https://lf-cdn.trae.ai/obj/trae-ai-us/pkg/app/releases/stable/2.3.106769/darwin/TRAE-darwin-arm64.dmg"
+  url "https://lf-cdn.trae.ai/obj/trae-ai-us/pkg/app/releases/stable/2.3.119966/darwin/TRAE-darwin-arm64.dmg"
   name "TRAE"
   desc "AI-powered code editor"
   homepage "https://www.trae.ai/"
